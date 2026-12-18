@@ -1,0 +1,21 @@
+# Your own inbox and state never go in the repo
+inbox.md
+inbox.md.*
+*.read
+.headmaster/
+
+# Claude Code writes these type files beside each mod on load
+mods/*/.claude-plugin/types/
+
+# Local settings, secrets, logs
+.env
+.env.*
+*.log
+.claude/settings.local.json
+
+# Python / Node / OS
+__pycache__/
+*.pyc
+node_modules/
+.DS_Store
+Thumbs.db
