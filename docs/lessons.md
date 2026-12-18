@@ -8,24 +8,24 @@ The first status band read small "I'm waiting on the user" files that each chat 
 answered chats stayed listed and a chat that really was waiting got missed. Reading the desktop app's session list, the
 same flag the sidebar uses, fixed it for good.
 
-**An empty band is still a band.**
+**An empty crow's nest still shows.**
 When the mod had nothing to show, the app still drew an empty bar, which looked broken. Now it draws nothing at all.
 
 **Reports interrupt.**
-Before the inbox, every finished job messaged the headmaster, and its conversation became a wall of reports the user
-didn't want to read. The inbox made reports silent; the headmaster reads them on request.
+Before the ship's log, every finished job messaged the Captain, and its conversation became a wall of reports the user
+didn't want to read. The ship's log made reports silent; the Captain reads them on request.
 
 **A question asked twice is a bug.**
 A nested chat sent its question upward "to be safe"; the parent asked the user again. Now questions stay where the answer
-is needed, and the band points the user there.
+is needed, and the crow's nest points the user there.
 
 **Rules nobody reads don't exist.**
-The inbox rule lived in one chat's notes for two weeks, so most chats never used it. Rules that every chat must follow go
+The ship's log rule lived in one chat's notes for two weeks, so most chats never used it. Rules that every chat must follow go
 in the global `~/.claude/CLAUDE.md`, nowhere else.
 
 **One-off checks must close themselves.**
 A scheduled check ended on a question and sat "needs you" for days in a chat nobody could find. Every scheduled or
-background check now ends with an inbox line and no question.
+background check now ends with a log entry and no question.
 
 **Never invent to fill a gap.**
 A chat that can't find a file, fact or step says so in one line. Filling the gap with a plausible stand-in looks finished

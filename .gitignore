@@ -1,8 +1,8 @@
-# Your own inbox and state never go in the repo
-inbox.md
-inbox.md.*
+# Your own ship's log and state never go in the repo
+ships-log.md
+ships-log.md.*
 *.read
-.headmaster/
+.claude-crew/
 
 # Claude Code writes these type files beside each mod on load
 mods/*/.claude-plugin/types/
@@ -19,3 +19,7 @@ __pycache__/
 node_modules/
 .DS_Store
 Thumbs.db
+
+# The Parrot's own settings (made by setup_parrot.py)
+parrot/config.json
+parrot/config.json.new

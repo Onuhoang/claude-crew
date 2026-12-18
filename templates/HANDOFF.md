@@ -1,6 +1,7 @@
 # HANDOFF: <CHAT_TITLE>
 
-<!-- Every chat keeps one of these in its folder. A fresh replica of the chat reads it first and needs nothing else.
+<!-- Every chat keeps one of these in its folder for the change of watch. A fresh replica of the chat reads it first and
+     needs nothing else.
      Keep it current: update it at the end of each block of work, not only at handoff. Newest first. -->
 
 ## Now
