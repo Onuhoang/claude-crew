@@ -1,0 +1,28 @@
+{
+  "name": "Parrot",
+  "user_name": "",
+  "captain_title": "Captain",
+
+  "wake_word": "hey_jarvis",
+  "wake_threshold": 0.5,
+  "hotkey": "f9",
+
+  "mic_device": null,
+  "speaker_device": null,
+  "silence_seconds": 1.2,
+  "max_record_seconds": 30,
+
+  "whisper_model": "small.en",
+  "whisper_device": "cpu",
+
+  "voice": "bm_george",
+  "voice_speed": 1.0,
+
+  "quick_model": "haiku",
+  "full_model": "sonnet",
+  "full_timeout_seconds": 600,
+  "full_allowed_tools": ["WebSearch", "WebFetch", "Read", "Glob", "Grep", "ListAgents", "SendMessage", "ToolSearch"],
+
+  "speak_captain_replies": true,
+  "port": 8765
+}

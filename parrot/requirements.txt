@@ -1,0 +1,6 @@
+numpy
+sounddevice
+pynput
+faster-whisper
+kokoro-onnx
+openwakeword
