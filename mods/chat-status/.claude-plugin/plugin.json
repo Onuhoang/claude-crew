@@ -1,0 +1,7 @@
+{
+  "name": "chat-status",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "A band above the prompt showing which of your other Claude Code chats are working, which just finished, and which are waiting on you",
+  "types": "./types/index.d.ts"
+}
